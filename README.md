@@ -1,1 +1,1 @@
-# Termux Controller Project - Instant Putin (TCP-IP)
+# Termux Controller Project - Instant Puting (TCP-IP)
