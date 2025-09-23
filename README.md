@@ -1,2 +1,2 @@
 # YACOO.BBS ChAiNiX YapiWebbArsenal
-Termux Controller Project - Instant Puting (TCP-IP)
+Termux Controller Project - Instant Puting
