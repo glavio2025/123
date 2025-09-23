@@ -1,2 +1,2 @@
-# YACOO.BBS ChAiNiX YapiWebbArsenal
+# YACOO.BBS ChAiNiX YapiWebbArsenall
 Termux Controller Project - Instant Puting
