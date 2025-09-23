@@ -3,7 +3,7 @@ Termux Controller Project - Instant Puting
 
 Xenforos, NextCloud, Wordpress -> Database(DB) -> WebbYapi(laravel12)
 
-<a href="https://drive.google.com/drive/u/0/mobile/folders/10JTl-_zq1IVHNL5x9fLPGRNBLXwJ245G/1yrwrEdukdGShnsXeizmIGwbazYm_SMfZ?sort=13&direction=a">скачать termux-backup.tar.gz</a>
+<a href="https://drive.google.com/file/d/1PNKui6kRnO7zVnEpZ8oXY9xr3MfRvJyY/view?usp=drivesdk">скачать termux-backup.tar.gz</a> 
 И восстановить в termux (android):
 
 
